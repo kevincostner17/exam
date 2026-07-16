@@ -4,7 +4,7 @@
 
 -question 2 and 3 notebooks available
 
--question on is not attempted
+-question 1 is not attempted
 
 
 thank you for the opportunity
